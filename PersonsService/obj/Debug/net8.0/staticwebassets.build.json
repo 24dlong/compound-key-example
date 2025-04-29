@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Avg03ErB6IyNJKj8cxGIQfBnLu63AIpyvsq5Er1liX8=",
+  "Source": "PersonsService",
+  "BasePath": "_content/PersonsService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,6 @@
+{
+  "subgraph": "Persons",
+  "http": {
+    "baseAddress": "http://localhost:5096/graphql"
+  }
+}
